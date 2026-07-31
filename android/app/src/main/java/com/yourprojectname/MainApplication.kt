@@ -1,4 +1,4 @@
-package com.yourprojectname
+package com.boss.helpingyoumas
 
 import android.app.Application
 import com.facebook.react.PackageList
